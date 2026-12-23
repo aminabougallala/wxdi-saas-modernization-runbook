@@ -7,37 +7,37 @@ import styles from './index.module.css';
 const phases = [
   {
     name: 'Set up',
-    summary: 'Get the platform running and your team into it.',
+    summary: 'Provision the platform and add your team.',
     stages: [
-      {n: 1, title: 'Get started', to: '/get-started', ready: true, text: 'Apply your subscription code, provision the service, and log in.'},
-      {n: 2, title: 'Access and projects', to: '/access-and-projects', partial: true, text: 'Give your team access and create your first project.'},
-      {n: 3, title: 'Remote engine', to: '/remote-engine', text: 'Stand up the engine that runs your jobs.'},
-      {n: 4, title: 'Connections and environments', to: '/connections-and-environments', text: 'Connect to your data and set up dev, test, and production.'},
+      {n: 1, title: 'Get started', to: '/get-started', ready: true, text: 'Apply a subscription code, provision the service, and log in.'},
+      {n: 2, title: 'Access and projects', to: '/access-and-projects', partial: true, text: 'Create projects and give your team access.'},
+      {n: 3, title: 'Remote engine', to: '/remote-engine', text: 'Deploy the remote engine that runs your jobs.'},
+      {n: 4, title: 'Connections and environments', to: '/connections-and-environments', text: 'Connect to data sources and set up your environments.'},
     ],
   },
   {
     name: 'Modernize',
-    summary: 'Move your legacy jobs and make them work.',
+    summary: 'Migrate your legacy jobs.',
     stages: [
-      {n: 5, title: 'Assess', to: '/assess', text: 'Inventory your legacy jobs and find out what migrates cleanly.'},
-      {n: 6, title: 'Migrate', to: '/migrate', text: "Move jobs across and fix what doesn't convert."},
-      {n: 7, title: 'Orchestrate', to: '/orchestrate', text: 'Rebuild sequences, scheduling, and parameters.'},
+      {n: 5, title: 'Assess', to: '/assess', text: 'Inventory your legacy jobs and identify required rework.'},
+      {n: 6, title: 'Migrate', to: '/migrate', text: 'Migrate jobs and resolve conversion issues.'},
+      {n: 7, title: 'Orchestrate', to: '/orchestrate', text: 'Rebuild sequences, schedules, and parameters.'},
     ],
   },
   {
     name: 'Go live',
-    summary: 'Prove it works, then switch over.',
+    summary: 'Validate the migration and switch to production.',
     stages: [
       {n: 8, title: 'Test', to: '/test', text: 'Validate results and performance against your legacy environment.'},
-      {n: 9, title: 'Promote to production', to: '/promote', text: 'Move work between environments with a repeatable release process.'},
-      {n: 10, title: 'Cut over', to: '/cut-over', text: 'Run in parallel, switch over, and go live.'},
+      {n: 9, title: 'Promote to production', to: '/promote', text: 'Promote work between environments with a repeatable process.'},
+      {n: 10, title: 'Cut over', to: '/cut-over', text: 'Run in parallel, then switch to production.'},
     ],
   },
   {
     name: 'Run',
-    summary: 'Keep it healthy after go-live.',
+    summary: 'Monitor and maintain the deployment.',
     stages: [
-      {n: 11, title: 'Operate', to: '/operate', text: 'Monitor, upgrade, scale, and back up.'},
+      {n: 11, title: 'Operate', to: '/operate', text: 'Monitor, upgrade, scale, and back up the deployment.'},
     ],
   },
 ];
@@ -59,26 +59,26 @@ function StageCard({n, title, to, text, ready, partial}) {
 
 export default function Home() {
   return (
-    <Layout title="Home" description="A step-by-step guide to modernizing onto watsonx.data integration, from cloud account to production.">
+    <Layout title="Home" description="How to modernize to watsonx.data integration on the fully managed control plane, from account setup to production operations.">
       <header className={styles.hero}>
         <div className={styles.inner}>
           <p className={styles.eyebrow}>IBM watsonx.data integration</p>
           <h1 className={styles.heroTitle}>Modernization Guide</h1>
           <p className={styles.heroText}>
-            Every step from provisioning your cloud account to running in production, in the order you do them, with the
-            problems to watch for along the way.
+            This guide describes how to modernize to watsonx.data integration on the fully managed control plane, from
+            account setup to production operations.
           </p>
           <div className={styles.actions}>
-            <Link className={styles.primaryBtn} to="/get-started">Start at step 1</Link>
-            <Link className={styles.secondaryBtn} to="/troubleshooting">Something broke?</Link>
+            <Link className={styles.primaryBtn} to="/get-started">Get started</Link>
+            <Link className={styles.secondaryBtn} to="/troubleshooting">Troubleshooting</Link>
           </div>
         </div>
       </header>
 
       <main className={styles.inner}>
         <section className={styles.journey}>
-          <h2 className={styles.sectionTitle}>The path to production</h2>
-          <p className={styles.sectionText}>Eleven stages in four phases. Work through them in order, or jump to where you are.</p>
+          <h2 className={styles.sectionTitle}>Stages</h2>
+          <p className={styles.sectionText}>The guide has 11 stages in four phases. Complete the stages in order.</p>
 
           {phases.map((phase, i) => (
             <div key={phase.name} className={styles.phase}>
@@ -97,11 +97,11 @@ export default function Home() {
         <section className={styles.support}>
           <Link to="/troubleshooting" className={styles.wide}>
             <h3 className={styles.cardTitle}>Troubleshooting</h3>
-            <p className={styles.cardText}>Known problems by stage, each with the symptom, the cause, and the fix.</p>
+            <p className={styles.cardText}>Known issues, with the symptom, cause, and resolution for each.</p>
           </Link>
           <Link to="/reference" className={styles.wide}>
             <h3 className={styles.cardTitle}>Reference</h3>
-            <p className={styles.cardText}>Checklists, security answers, a glossary, and links to IBM documentation.</p>
+            <p className={styles.cardText}>Checklists, security information, a glossary, and links to IBM documentation.</p>
           </Link>
         </section>
       </main>

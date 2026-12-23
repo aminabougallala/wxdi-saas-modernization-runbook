@@ -1,18 +1,18 @@
 ---
 title: Promote to production
-description: Move work between environments with a repeatable release process.
+description: Promote work between environments with a repeatable release process.
 ---
 
 # Promote to production
 
-Move work between environments with a repeatable release process.
+Promote work between environments with a repeatable release process.
 
-:::info[Coming soon]
-This section is planned and not written yet.
+:::info
+This section is not available yet.
 :::
 
-## What this section will cover
+## Planned topics
 
-- Promoting between environments
+- Promotion between environments
 - CI/CD
 - Release checklist

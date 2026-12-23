@@ -1,52 +1,47 @@
 ---
 sidebar_position: 1
 title: Create a project
-description: Create your first watsonx.data integration project.
+description: Create a project in watsonx.data integration.
 ---
 
 import InteractiveDemo from '@site/src/components/InteractiveDemo';
 
 # Create a project
 
-By the end of this page, you have a project: the workspace that holds your flows, connections, and other assets.
+This page describes how to create a project in watsonx.data integration.
 
-- **Who does this:** Anyone who can log in to the control plane
-- **You need:** A [provisioned service](../get-started/02-provision-watsonx-data-integration.md), including Cloud Object Storage
+## Overview
 
-:::caution[Open question]
-Can any user create a project, or does it take a specific role? And how should a team decide how many projects to create: one per legacy project, one per environment, or something else?
-:::
+A project is a workspace for your flows, connections, and other assets. Each project stores its assets in IBM Cloud Object Storage.
 
-Click through the walkthrough, or follow the written steps below it.
+## Requirements
+
+- A watsonx.data integration service and a Cloud Object Storage instance. Refer to [Provision watsonx.data integration](../get-started/02-provision-watsonx-data-integration.md).
+
+## Create a project
+
+To practice the steps before you create a project, use the interactive walkthrough.
 
 <InteractiveDemo src="https://demo-now.techzone.ibm.com/psl/p3j0xe0" title="Create a project" />
 
-## Steps
+Complete the following steps to create a project:
 
-1. On the home page, find the **Projects** tile and select **Add project** (+).
+1. On the home page, click **Add project** (+) in the **Projects** tile.
 
-2. Enter a **Name** for the project. The example uses `STAGING`.
+   ![The home page with the Add project button outlined](./img/add-project.png)
 
-3. Add a **Description** (optional). Say what the project is for; the example notes the legacy project it comes from.
+2. Enter a **Name**.
 
-4. Add **Tags** (optional) to make projects easier to find. Separate tags with commas and press Enter. The example adds `DEV`.
+   ![The Create a project form with the Name field outlined](./img/name.png)
 
-5. Check that **Storage** shows your Cloud Object Storage instance, then select **Create**.
+3. Optional: Enter a **Description**.
 
-   :::warning
-   If **Storage** is empty, Cloud Object Storage has not been provisioned for this account. Go back to [Provision watsonx.data integration](../get-started/02-provision-watsonx-data-integration.md) and complete Step 1.
-   :::
+   ![The Description field outlined](./img/description.png)
 
-:::caution[Open question]
-Is the warning above right about what the reader sees when Object Storage is missing? I wrote it from the form layout, not from a failed attempt.
-:::
+4. Optional: Enter one or more **Tags**. Separate tags with commas, then press Enter.
 
-## Check your work
+   ![The Tags field outlined, with a DEV tag added](./img/tags.png)
 
-:::caution[Open question]
-What does the reader see after selecting Create, and how do they confirm the project exists? The recording stops at the Create button.
-:::
+5. Verify that **Storage** shows your Cloud Object Storage instance, then click **Create**.
 
-:::caution[Open question]
-What is the next page? The likely one is giving the rest of the team access to the project.
-:::
+   ![The Storage field and the Create button outlined](./img/create.png)

@@ -1,18 +1,18 @@
 ---
 title: Troubleshooting
-description: Known problems, with symptom, cause, and fix.
+description: Known issues, with the symptom, cause, and resolution for each.
 ---
 
 # Troubleshooting
 
-Known problems, with symptom, cause, and fix.
+Known issues, with the symptom, cause, and resolution for each.
 
-:::info[Coming soon]
-This section is planned and not written yet.
+:::info
+This section is not available yet.
 :::
 
-## What this section will cover
+## Planned topics
 
-- One article per problem
-- Each article lists the symptom, cause, fix, and how to verify
-- Tagged by the stage where the problem appears
+- One article for each issue
+- Symptom, cause, resolution, and verification for each issue
+- Issues grouped by stage

@@ -1,33 +1,44 @@
-.wrap {
+.wrap,
+.wrapExpanded {
   border: 1px solid var(--ifm-color-emphasis-300);
   border-radius: 8px;
   overflow: hidden;
-  margin: 1.5rem 0 2rem;
   background: var(--ifm-background-surface-color);
+  display: flex;
+  flex-direction: column;
+}
+
+.wrap {
+  margin: 1.5rem 0 2rem;
+}
+
+/* Holds the page layout in place while the demo is expanded. */
+.placeholder {
+  margin: 1.5rem 0 2rem;
+  aspect-ratio: 16 / 10.6;
+}
+
+.backdrop {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.6);
+  z-index: 999;
+}
+
+.wrapExpanded {
+  position: fixed;
+  inset: 2.5vh 2.5vw;
+  z-index: 1000;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.4);
 }
 
 .bar {
   display: flex;
   align-items: center;
   gap: 0.75rem;
-  padding: 0.6rem 0.9rem;
+  padding: 0.5rem 0.6rem 0.5rem 0.9rem;
   border-bottom: 1px solid var(--ifm-color-emphasis-300);
   font-size: 0.9rem;
-}
-
-.label {
-  font-size: 0.72rem;
-  font-weight: 600;
-  letter-spacing: 0.06em;
-  text-transform: uppercase;
-  color: #fff;
-  background: var(--ifm-color-primary);
-  padding: 0.15rem 0.55rem;
-  border-radius: 999px;
-}
-
-[data-theme='dark'] .label {
-  color: #000;
 }
 
 .title {
@@ -35,15 +46,38 @@
   flex: 1;
 }
 
-.open {
+.toggle {
+  font: inherit;
+  font-weight: 600;
   font-size: 0.85rem;
-  white-space: nowrap;
+  padding: 0.35rem 0.9rem;
+  border-radius: 6px;
+  border: 1px solid var(--ifm-color-primary);
+  background: var(--ifm-color-primary);
+  color: #fff;
+  cursor: pointer;
+}
+
+[data-theme='dark'] .toggle {
+  color: #000;
+}
+
+.toggle:hover {
+  filter: brightness(0.92);
 }
 
 .frame {
   display: block;
   border: none;
   width: 100%;
-  aspect-ratio: 16 / 10;
   background: var(--ifm-color-emphasis-100);
+}
+
+.wrap .frame {
+  aspect-ratio: 16 / 10;
+}
+
+.wrapExpanded .frame {
+  flex: 1;
+  min-height: 0;
 }

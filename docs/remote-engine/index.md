@@ -1,19 +1,19 @@
 ---
 title: Remote engine
-description: Stand up the engine that runs your jobs.
+description: Deploy the remote engine that runs your jobs.
 ---
 
 # Remote engine
 
-Stand up the engine that runs your jobs.
+Deploy the remote engine that runs your jobs.
 
-:::info[Coming soon]
-This section is planned and not written yet.
+:::info
+This section is not available yet.
 :::
 
-## What this section will cover
+## Planned topics
 
 - Infrastructure and sizing
-- Installing the remote engine
+- Remote engine installation
 - Storage mounts, networking, and firewall rules
 - Security review

@@ -1,18 +1,18 @@
 ---
 title: Assess
-description: Inventory your legacy jobs and find out what migrates cleanly.
+description: Inventory your legacy jobs and identify the jobs that require rework.
 ---
 
 # Assess
 
-Inventory your legacy jobs and find out what migrates cleanly.
+Inventory your legacy jobs and identify the jobs that require rework.
 
-:::info[Coming soon]
-This section is planned and not written yet.
+:::info
+This section is not available yet.
 :::
 
-## What this section will cover
+## Planned topics
 
-- Inventorying jobs, sequences, routines, and parameter sets
-- Scoring complexity
-- What converts cleanly and what needs rework
+- Inventory of jobs, sequences, routines, and parameter sets
+- Complexity scoring
+- Jobs that convert without changes and jobs that require rework

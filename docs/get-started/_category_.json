@@ -4,6 +4,6 @@
   "link": {
     "type": "generated-index",
     "slug": "/get-started",
-    "description": "From subscription code to your first login on the fully managed SaaS control plane."
+    "description": "Set up an IBM Cloud account, provision watsonx.data integration, and log in to the control plane."
   }
 }

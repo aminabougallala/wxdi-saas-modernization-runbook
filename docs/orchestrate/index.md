@@ -1,18 +1,18 @@
 ---
 title: Orchestrate
-description: Rebuild sequences, scheduling, and parameters.
+description: Rebuild sequences, schedules, and parameters.
 ---
 
 # Orchestrate
 
-Rebuild sequences, scheduling, and parameters.
+Rebuild sequences, schedules, and parameters.
 
-:::info[Coming soon]
-This section is planned and not written yet.
+:::info
+This section is not available yet.
 :::
 
-## What this section will cover
+## Planned topics
 
-- Sequences to pipelines
-- Scheduling
+- Sequences and pipelines
+- Schedules
 - Parameters across environments

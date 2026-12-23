@@ -13,7 +13,8 @@ npm start
 
 - Pages live in `docs/`. Each folder is a stage; each Markdown file is a page.
 - Stage cards on the home page are in `src/pages/index.js`.
-- To embed a Navattic demo in a page, import `InteractiveDemo` and pass the demo's live link.
+- To embed a Navattic demo in a page, import `InteractiveDemo` and pass the demo's live link. Readers click Expand to enlarge it in place.
+- Unanswered content questions are tracked in `OPEN_QUESTIONS.md`.
 
 ## Publishing
 

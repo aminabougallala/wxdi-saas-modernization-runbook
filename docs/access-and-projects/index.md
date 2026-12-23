@@ -1,21 +1,17 @@
 ---
 title: Access and projects
-description: Give your team access and create your first project.
+description: Create projects and give your team access.
 ---
 
 # Access and projects
 
-Give your team access and create your first project.
+Create projects and give your team access.
 
-:::info[In progress]
-The first page is written. More pages are planned.
-:::
-
-## Pages
+## Topics
 
 - [Create a project](./01-create-a-project.md)
 
-## Still to come
+## Planned topics
 
-- Inviting users and assigning roles
-- Who needs which permission
+- User invitations and role assignments
+- Required permissions for each role

@@ -1,17 +1,17 @@
 ---
 title: Reference
-description: Checklists, security answers, glossary, and links.
+description: Checklists, security information, a glossary, and links to IBM documentation.
 ---
 
 # Reference
 
-Checklists, security answers, glossary, and links.
+Checklists, security information, a glossary, and links to IBM documentation.
 
-:::info[Coming soon]
-This section is planned and not written yet.
+:::info
+This section is not available yet.
 :::
 
-## What this section will cover
+## Planned topics
 
 - Security FAQ
 - Checklists

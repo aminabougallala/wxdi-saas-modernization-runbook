@@ -1,19 +1,19 @@
 ---
 title: Operate
-description: Monitor, upgrade, scale, and back up.
+description: Monitor, upgrade, scale, and back up the deployment.
 ---
 
 # Operate
 
-Monitor, upgrade, scale, and back up.
+Monitor, upgrade, scale, and back up the deployment.
 
-:::info[Coming soon]
-This section is planned and not written yet.
+:::info
+This section is not available yet.
 :::
 
-## What this section will cover
+## Planned topics
 
-- Monitoring and alerting
+- Monitoring and alerts
 - Upgrades
 - Scaling
 - Backup and recovery

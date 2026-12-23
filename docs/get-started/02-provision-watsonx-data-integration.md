@@ -1,87 +1,77 @@
 ---
 sidebar_position: 2
 title: Provision watsonx.data integration
-description: Provision Cloud Object Storage and watsonx.data integration, then log in to the control plane.
+description: Provision IBM Cloud Object Storage and watsonx.data integration, then log in to the control plane.
 ---
 
 # Provision watsonx.data integration
 
-By the end of this page, watsonx.data integration is running on the fully managed SaaS control plane in your chosen region, and you have logged in for the first time.
+This page describes how to provision IBM Cloud Object Storage and watsonx.data integration, and how to log in to the control plane.
 
-- **Who does this:** The person who owns or administers the IBM Cloud account
-- **You need:** A completed [account setup](./01-set-up-ibm-cloud-account.md) (credits applied, resource group created) and your chosen region: Toronto, Dallas, or Frankfurt
+## Overview
 
-:::caution[Open question]
-Roughly how long does this page take end to end, including the wait for each service to show Active?
-:::
+watsonx.data integration runs on a fully managed control plane in the IBM Cloud region that you select. Projects store their assets in IBM Cloud Object Storage, so you provision a Cloud Object Storage instance first.
 
-## Step 1: Provision IBM Cloud Object Storage
+## Requirements
 
-Cloud Object Storage (COS) is provisioned once per account.
+- An IBM Cloud account with a subscription code applied and a resource group. Refer to [Set up your IBM Cloud account](./01-set-up-ibm-cloud-account.md).
+- The region for your control plane: Toronto, Dallas, or Frankfurt.
 
-:::caution[Open question]
-What should the reader do if the account already has a COS instance: reuse it and skip this step? And one line on what watsonx.data integration uses COS for would help here.
-:::
+## Provision Cloud Object Storage
 
-1. In **Search resources and products** at the top of the page, search for `object storage` and select the **Object Storage** service from the catalog results.
+You provision Cloud Object Storage one time for each account.
 
-   ![The catalog search results with Object Storage highlighted](./img/shot-011.jpg)
+1. In the search bar, enter `object storage`, then click **Object Storage** in the catalog results.
+
+   ![The catalog search results with Object Storage outlined](./img/shot-011.jpg)
 
 2. Select the **Standard** plan.
 
-3. Rename the service if you prefer, and under **Select a resource group** choose the group you created during account setup.
+3. In **Select a resource group**, select your resource group. Optionally, change the service name.
 
-   ![The Object Storage configuration with the resource group selector highlighted](./img/shot-014.jpg)
+   ![The Standard plan and the resource group field outlined](./img/shot-014.jpg)
 
-4. Agree to the terms and select **Create**.
+4. Accept the terms, then click **Create**.
 
-5. Open the **Resource list** and confirm the service shows **Active** under **Storage**.
+5. Open the **Resource list** and verify that the service is **Active** under **Storage**.
 
-   ![The Resource list showing Object Storage as Active](./img/shot-013.jpg)
+   ![The Resource list with the Object Storage instance active](./img/shot-013.jpg)
 
-## Step 2: Provision watsonx.data integration
+## Provision the service
 
-This creates your watsonx.data integration service on the fully managed control plane in the region you choose.
+1. In the search bar, enter `watsonx.data integration`, then click the service in the catalog results.
 
-1. In **Search resources and products**, search for `watsonx.data integration` and select it from the catalog results.
+   ![The catalog search results with watsonx.data integration outlined](./img/shot-015.jpg)
 
-   ![The catalog search results with watsonx.data integration highlighted](./img/shot-015.jpg)
+2. In **Select a location**, select the region for your control plane.
 
-2. Under **Select a location**, choose the region for your control plane: Toronto, Dallas, or Frankfurt.
+   ![The location list](./img/shot-016.jpg)
 
-   ![The location selector](./img/shot-016.jpg)
-
-   :::tip
-   Note the region you choose. You need it when you log in.
+   :::note
+   Record the region. You need it to log in.
    :::
 
 3. Select the **Essentials** plan.
 
-   ![The plan list with Essentials highlighted](./img/shot-017.jpg)
+   ![The plan list with Essentials outlined](./img/shot-017.jpg)
 
-4. Rename the service if you prefer, and select the resource group you created during account setup.
+4. Select your resource group. Optionally, change the service name.
 
    ![The service name and resource group fields](./img/shot-018.jpg)
 
-5. Agree to the license terms and select **Create**.
+5. Accept the license terms, then click **Create**.
 
-   ![The license terms checkbox and Create button](./img/shot-019.jpg)
+   ![The license terms checkbox and the Create button](./img/shot-019.jpg)
 
-6. Open the **Resource list** and confirm the service shows **Active** under **Analytics**.
+6. Open the **Resource list** and verify that the service is **Active** under **Analytics**.
 
-   ![The Resource list showing watsonx.data integration as Active](./img/shot-020.jpg)
+   ![The Resource list with the watsonx.data integration service active](./img/shot-020.jpg)
 
-:::caution[Open question]
-Is Essentials always the right plan, or does it depend on what the customer bought? If it varies, say how the reader knows which to pick.
-:::
+## Log in to the control plane
 
-## Step 3: Log in to the control plane
+1. Open a private browser window. For your first login, a private window prevents conflicts with existing IBM Cloud sessions.
 
-Use the login page for the region you selected in Step 2.
-
-1. For your first login, clear your browser cookies or use a private (incognito) window.
-
-2. Open the login page for your region:
+2. Go to the login page for your region.
 
    | Region | Login page |
    |---|---|
@@ -89,30 +79,22 @@ Use the login page for the region you selected in Step 2.
    | Dallas | https://dataplatform.cloud.ibm.com/df/home?context=df |
    | Frankfurt | https://eu.dataplatform.cloud.ibm.com/df/home?context=df |
 
-3. On the login page, check that **Work with resources in this IBM Cloud region** shows the region you provisioned in. Change it from the list if needed.
+3. Verify that **Work with resources in this IBM Cloud region** shows your region.
 
-   ![The login page with the region selector highlighted](./img/shot-021.jpg)
+   ![The login page with the region field outlined](./img/shot-021.jpg)
 
-4. Enter your IBMid and select **Log in**.
+4. Enter your IBMid, then click **Log in**.
 
-   ![The IBMid field and Log in button](./img/shot-022.jpg)
+   ![The IBMid field and the Log in button](./img/shot-022.jpg)
 
-:::caution[Open question]
-What does the reader see if they skip the private window, pick the wrong region, or land in the wrong context? Those symptoms belong in a troubleshooting article linked from here.
-:::
+5. On the home page, verify that the region selector shows your region.
 
-## Check your work
+   ![The home page with the region selector outlined](./img/shot-023.jpg)
 
-1. On the home page, the region selector in the top bar shows the correct region.
-
-   ![The home page with the region selector highlighted](./img/shot-023.jpg)
-
-2. In the app switcher (the grid icon at the top right), **Data Fabric** is the selected context.
+6. Click the app switcher and verify that **Data Fabric** is selected.
 
    ![The app switcher with Data Fabric selected](./img/shot-024.jpg)
 
-You are ready to start working in watsonx.data integration.
+## Next steps
 
-:::caution[Open question]
-What is the next page? At this point one person can log in. The likely next stage is giving the rest of the team access and creating the first project.
-:::
+[Create a project](../access-and-projects/01-create-a-project.md) to hold your flows and connections.

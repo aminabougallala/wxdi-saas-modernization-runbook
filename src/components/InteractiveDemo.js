@@ -1,24 +1,37 @@
-import React from 'react';
+import React, {useEffect, useState} from 'react';
 import styles from './InteractiveDemo.module.css';
 
 // Embeds a Navattic interactive demo. Pass the demo's live share URL as `src`.
+// "Expand" enlarges the demo to fill the browser window without leaving the page.
 export default function InteractiveDemo({src, title = 'Interactive walkthrough'}) {
+  const [expanded, setExpanded] = useState(false);
+
+  useEffect(() => {
+    if (!expanded) return undefined;
+    const onKey = (event) => {
+      if (event.key === 'Escape') setExpanded(false);
+    };
+    const previousOverflow = document.body.style.overflow;
+    document.body.style.overflow = 'hidden';
+    window.addEventListener('keydown', onKey);
+    return () => {
+      document.body.style.overflow = previousOverflow;
+      window.removeEventListener('keydown', onKey);
+    };
+  }, [expanded]);
+
   return (
-    <div className={styles.wrap}>
-      <div className={styles.bar}>
-        <span className={styles.label}>Try it</span>
-        <span className={styles.title}>{title}</span>
-        <a className={styles.open} href={src} target="_blank" rel="noopener noreferrer">
-          Open full screen
-        </a>
+    <div className={expanded ? styles.placeholder : undefined}>
+      {expanded && <div className={styles.backdrop} onClick={() => setExpanded(false)} />}
+      <div className={expanded ? styles.wrapExpanded : styles.wrap}>
+        <div className={styles.bar}>
+          <span className={styles.title}>Interactive walkthrough: {title}</span>
+          <button type="button" className={styles.toggle} onClick={() => setExpanded(!expanded)}>
+            {expanded ? 'Close' : 'Expand'}
+          </button>
+        </div>
+        <iframe className={styles.frame} src={src} title={title} loading="lazy" allow="fullscreen" />
       </div>
-      <iframe
-        className={styles.frame}
-        src={src}
-        title={title}
-        loading="lazy"
-        allow="fullscreen"
-      />
     </div>
   );
 }

@@ -7,13 +7,13 @@ description: Validate results and performance against your legacy environment.
 
 Validate results and performance against your legacy environment.
 
-:::info[Coming soon]
-This section is planned and not written yet.
+:::info
+This section is not available yet.
 :::
 
-## What this section will cover
+## Planned topics
 
 - Validation approach
-- Comparing data between old and new
+- Data comparison between environments
 - Performance baselines
 - Sign-off criteria

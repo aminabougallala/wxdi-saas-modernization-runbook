@@ -1,18 +1,18 @@
 ---
 title: Connections and environments
-description: Connect to your data sources and set up dev, test, and production.
+description: Connect to your data sources and set up development, test, and production environments.
 ---
 
 # Connections and environments
 
-Connect to your data sources and set up dev, test, and production.
+Connect to your data sources and set up development, test, and production environments.
 
-:::info[Coming soon]
-This section is planned and not written yet.
+:::info
+This section is not available yet.
 :::
 
-## What this section will cover
+## Planned topics
 
-- Creating connections and managing credentials
-- Environment layout for dev, test, and production
-- Parameter sets per environment
+- Connections and credentials
+- Environment layout for development, test, and production
+- Parameter sets for each environment

@@ -1,17 +1,17 @@
 ---
 title: Cut over
-description: Run in parallel, switch over, and go live.
+description: Run both environments in parallel, then switch to production.
 ---
 
 # Cut over
 
-Run in parallel, switch over, and go live.
+Run both environments in parallel, then switch to production.
 
-:::info[Coming soon]
-This section is planned and not written yet.
+:::info
+This section is not available yet.
 :::
 
-## What this section will cover
+## Planned topics
 
 - Parallel runs
 - Go-live checklist

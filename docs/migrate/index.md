@@ -1,19 +1,19 @@
 ---
 title: Migrate
-description: Move jobs across and fix what doesn't convert.
+description: Migrate jobs and resolve conversion issues.
 ---
 
 # Migrate
 
-Move jobs across and fix what doesn't convert.
+Migrate jobs and resolve conversion issues.
 
-:::info[Coming soon]
-This section is planned and not written yet.
+:::info
+This section is not available yet.
 :::
 
-## What this section will cover
+## Planned topics
 
-- Exporting from the legacy environment and importing
-- Job patterns and their modern equivalents
+- Export from the legacy environment and import
+- Job patterns and their equivalents
 - Server jobs and custom routines
 - Known conversion issues
