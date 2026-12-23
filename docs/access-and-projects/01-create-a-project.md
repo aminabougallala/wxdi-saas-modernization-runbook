@@ -22,11 +22,18 @@ Create one project for each existing DataStage project. Use these projects as yo
 
 ## Create a project
 
-To practice the steps before you create a project, use the interactive walkthrough.
+This page provides the procedure in two forms:
+
+- **Interactive walkthrough**: a simulation of the product that you click through on this page. Use it to learn the procedure. It does not change your account.
+- **Procedure**: the written steps to complete in your own account.
+
+### Interactive walkthrough
 
 <InteractiveDemo src="https://demo-now.techzone.ibm.com/psl/p3j0xe0" title="Create a project" />
 
-Complete the following steps to create a project:
+### Procedure
+
+Complete the following steps in watsonx.data integration to create a project:
 
 1. On the home page, click **Add project** (+) in the **Projects** tile.
 

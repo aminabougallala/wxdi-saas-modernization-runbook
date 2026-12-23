@@ -1,6 +1,6 @@
 .wrap,
 .wrapExpanded {
-  border: 1px solid var(--ifm-color-emphasis-300);
+  border: 2px solid var(--ifm-color-primary);
   border-radius: 8px;
   overflow: hidden;
   background: var(--ifm-background-surface-color);
@@ -15,7 +15,7 @@
 /* Holds the page layout in place while the demo is expanded. */
 .placeholder {
   margin: 1.5rem 0 2rem;
-  aspect-ratio: 16 / 10.6;
+  aspect-ratio: 16 / 11.2;
 }
 
 .backdrop {
@@ -37,8 +37,35 @@
   align-items: center;
   gap: 0.75rem;
   padding: 0.5rem 0.6rem 0.5rem 0.9rem;
-  border-bottom: 1px solid var(--ifm-color-emphasis-300);
   font-size: 0.9rem;
+  background: var(--ifm-color-primary);
+  color: #fff;
+}
+
+[data-theme='dark'] .bar {
+  color: #000;
+}
+
+.badge {
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.07em;
+  text-transform: uppercase;
+  padding: 0.15rem 0.5rem;
+  border-radius: 4px;
+  background: rgba(255, 255, 255, 0.22);
+}
+
+[data-theme='dark'] .badge {
+  background: rgba(0, 0, 0, 0.18);
+}
+
+.caption {
+  padding: 0.55rem 0.9rem;
+  font-size: 0.85rem;
+  color: var(--ifm-color-emphasis-800);
+  background: var(--ifm-color-emphasis-100);
+  border-top: 1px solid var(--ifm-color-emphasis-300);
 }
 
 .title {
@@ -52,18 +79,14 @@
   font-size: 0.85rem;
   padding: 0.35rem 0.9rem;
   border-radius: 6px;
-  border: 1px solid var(--ifm-color-primary);
-  background: var(--ifm-color-primary);
-  color: #fff;
+  border: 1px solid currentColor;
+  background: transparent;
+  color: inherit;
   cursor: pointer;
 }
 
-[data-theme='dark'] .toggle {
-  color: #000;
-}
-
 .toggle:hover {
-  filter: brightness(0.92);
+  background: rgba(255, 255, 255, 0.18);
 }
 
 .frame {
