@@ -63,9 +63,9 @@ export default function Home() {
       <header className={styles.hero}>
         <div className={styles.inner}>
           <p className={styles.eyebrow}>IBM watsonx.data integration</p>
-          <h1 className={styles.heroTitle}>Modernization Guide</h1>
+          <h1 className={styles.heroTitle}>SaaS Modernization Runbook</h1>
           <p className={styles.heroText}>
-            This guide describes how to modernize to watsonx.data integration on the fully managed control plane, from
+            This runbook describes how to modernize to watsonx.data integration on the fully managed control plane, from
             account setup to production operations.
           </p>
           <div className={styles.actions}>
@@ -78,7 +78,7 @@ export default function Home() {
       <main className={styles.inner}>
         <section className={styles.journey}>
           <h2 className={styles.sectionTitle}>Stages</h2>
-          <p className={styles.sectionText}>The guide has 11 stages in four phases. Complete the stages in order.</p>
+          <p className={styles.sectionText}>The runbook has 11 stages in four phases. Complete the stages in order.</p>
 
           {phases.map((phase, i) => (
             <div key={phase.name} className={styles.phase}>

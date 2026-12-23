@@ -21,7 +21,7 @@ A subscription code adds the credits that you use to provision watsonx.data inte
 - A work email address to use as your IBMid.
 
 :::note
-The screenshots in this guide use a sample account, `1234567 - Cedar Goods`, and a sample resource group, `CedarGoods`. Pink outlines mark the control to use.
+The screenshots in this runbook use a sample account, `1234567 - Cedar Goods`, and a sample resource group, `CedarGoods`. Pink outlines mark the control to use.
 :::
 
 ## Apply the subscription code

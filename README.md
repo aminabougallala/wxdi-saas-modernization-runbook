@@ -1,6 +1,6 @@
-# watsonx.data integration Modernization Guide
+# watsonx.data integration SaaS Modernization Runbook
 
-A step-by-step guide from cloud account to production, built with Docusaurus.
+A step-by-step runbook from cloud account to production, built with Docusaurus.
 
 ## Run it locally
 

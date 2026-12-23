@@ -3,7 +3,7 @@ import {themes as prismThemes} from 'prism-react-renderer';
 
 /** @type {import('@docusaurus/types').Config} */
 const config = {
-  title: 'watsonx.data integration Modernization Guide',
+  title: 'watsonx.data integration SaaS Modernization Runbook',
   tagline: 'From cloud account to production',
   favicon: 'img/logo.svg',
 
@@ -37,8 +37,8 @@ const config = {
       colorMode: {respectPrefersColorScheme: true},
       docs: {sidebar: {autoCollapseCategories: true}},
       navbar: {
-        title: 'Modernization Guide',
-        logo: {alt: 'Modernization Guide', src: 'img/logo.svg'},
+        title: 'SaaS Modernization Runbook',
+        logo: {alt: 'SaaS Modernization Runbook', src: 'img/logo.svg'},
         items: [
           {to: '/get-started', label: 'Get started', position: 'left'},
           {
