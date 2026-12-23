@@ -14,6 +14,8 @@ This page describes how to create a project in watsonx.data integration.
 
 A project is a workspace for your flows, connections, and other assets. Each project stores its assets in IBM Cloud Object Storage.
 
+Create one project for each existing DataStage project. Use these projects as your development environment. When you migrate, import the production version of each legacy project.
+
 ## Requirements
 
 - A watsonx.data integration service and a Cloud Object Storage instance. Refer to [Provision watsonx.data integration](../get-started/02-provision-watsonx-data-integration.md).
@@ -45,3 +47,11 @@ Complete the following steps to create a project:
 5. Verify that **Storage** shows your Cloud Object Storage instance, then click **Create**.
 
    ![The Storage field and the Create button outlined](./img/create.png)
+
+   :::note
+   If your account does not have a Cloud Object Storage instance, the form prompts you to create one.
+   :::
+
+6. Verify that the project opens on the **Overview** tab and that the project name appears at the top of the page.
+
+   ![The project Overview tab with the project name outlined](./img/project-overview.png)

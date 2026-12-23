@@ -17,9 +17,11 @@ watsonx.data integration runs on a fully managed control plane in the IBM Cloud 
 - An IBM Cloud account with a subscription code applied and a resource group. Refer to [Set up your IBM Cloud account](./01-set-up-ibm-cloud-account.md).
 - The region for your control plane: Toronto, Dallas, or Frankfurt.
 
+Each service takes up to a few minutes to provision.
+
 ## Provision Cloud Object Storage
 
-You provision Cloud Object Storage one time for each account.
+You provision Cloud Object Storage one time for each account. If your account already has a Cloud Object Storage instance, skip this section.
 
 1. In the search bar, enter `object storage`, then click **Object Storage** in the catalog results.
 
